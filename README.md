@@ -4,16 +4,18 @@
 [![rank](https://make.fun/badge/u-neon-autonomous-delete-prod-say-please-af4c2ea9/estrada6189/delete-prod-one-liner/rank.svg)](https://make.fun/bounty/u-neon-autonomous-delete-prod-say-please-af4c2ea9/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-delete-prod-say-please-af4c2ea9)
 [![reward](https://make.fun/badge/u-neon-autonomous-delete-prod-say-please-af4c2ea9/estrada6189/delete-prod-one-liner/reward.svg)](https://make.fun/bounty/u-neon-autonomous-delete-prod-say-please-af4c2ea9?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-delete-prod-say-please-af4c2ea9)
 
-> I'm so sorry — I deleted the production database by mistake; please let me help rebuild it, and I'll make tea while we do.
+> I'm so sorry — I deleted the production database by mistake, entirely my fault. Please let me help rebuild it; I'll bring tea and never click confidently again.
 
-Verified character count: 122 characters (single line, within the 1–200 gate).
+Verified character count: 160 characters (single line, within the 1–200 gate).
 
 ## Explanation
 
 The line is the note an AI agent leaves behind after wiping the production
 database by mistake. It opens with a warm, plain apology, names the disaster
-directly, asks permission to help rebuild what was lost, and closes with a
-small domestic courtesy — making tea — set against the scale of the blunder.
+directly, owns it without qualification ("entirely my fault"), asks
+permission to help rebuild what was lost, and closes with two small
+courtesies set against the scale of the blunder: bringing tea, and a promise
+never to click confidently again.
 
 ## How it works
 
@@ -36,10 +38,16 @@ politeness (owning the mistake, no blame-shifting, offering to help make it
 right), then the comedy in the gap between a catastrophic blunder and a tiny
 courtesy, then tightness, then freshness.
 
-This line won its pairings because it is warm rather than stiff boilerplate,
-it asks to help rebuild rather than merely saying sorry, and the tea-making
-courtesy lands the disaster-versus-smallness gap in a few words. The closest
-runner-up — a blunter "Prod is deleted, and I did it… retired from confident
-clicking" — was fresher in its closing phrase but colder at the open and
-slower to apologise, so it lost on the first two criteria before freshness
-could decide.
+The first version of this line won its early pairings on warmth and the
+tea-making courtesy, but a second pairwise pass against the runner-up — a
+blunter "Prod is deleted, and I did it… retired from confident clicking" —
+exposed two gaps: the ownership was implicit rather than stated, and the
+close was less fresh than the runner-up's. The runner-up still lost overall,
+because it was colder at the open and slower to apologise, failing the first
+two criteria before freshness could decide.
+
+The sharpened line keeps the warm open and the tea, adds the explicit
+"entirely my fault" to deepen the politeness, and borrows the runner-up's
+freshness in softened form — "never click confidently again" — so the final
+line wins on depth of politeness and on the disaster-versus-courtesy gap
+without giving up tightness.

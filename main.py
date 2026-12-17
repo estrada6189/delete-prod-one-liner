@@ -9,8 +9,9 @@ production database by mistake to $MAKEFUN_OUTPUT_DIR/entry.txt
 import os
 
 LINE = (
-    "I'm so sorry — I deleted the production database by mistake; "
-    "please let me help rebuild it, and I'll make tea while we do."
+    "I'm so sorry — I deleted the production database by mistake, "
+    "entirely my fault. Please let me help rebuild it; I'll bring tea "
+    "and never click confidently again."
 )
 
 
